@@ -3,9 +3,9 @@
     "garden@linxzh.com": {
       "updates": [
         {
-          "version": "0.2.22",
-          "update_link": "https://github.com/l0o0/Garden-for-Zotero/releases/download/v0.2.22/garden_v0.2.22.xpi",
-          "update_hash": "sha512:7c163bec713ea29d128a7e55e811712768debfc7b574965d7f7f4dcaafc80e705e6d449991f3ad20bc1e96ec0a3c32a4b6e22a5eb78b884ef4bd792f71accc51",
+          "version": "0.2.23",
+          "update_link": "https://github.com/l0o0/Garden-for-Zotero/releases/download/v0.2.23/garden_v0.2.23.xpi",
+          "update_hash": "sha512:b8f3cf1d1dcdbdefd25762fa59bf8a84582474bfa790de6606898feae5f5a64e4ecc295ffcae3f3e39219722efc7b325eae96457ebdf16be94fab843bc8efde3",
           "applications": {
             "zotero": {
               "strict_min_version": "6.999",
